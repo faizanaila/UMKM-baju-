@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Midnight Vein - Grunge & Goth Fashion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Righteous&display=swap");
+
+      * {
+        font-family: "Courier Prime", monospace;
+      }
+
+      h1,
+      h2,
+      h3,
+      .title {
+        font-family: "Righteous", cursive;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+
+      .glow-text {
+        text-shadow: 0 0 20px rgba(193, 18, 31, 0.6);
+      }
+
+      .glitch {
+        position: relative;
+      }
+
+      .glitch::before,
+      .glitch::after {
+        content: attr(data-text);
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+      }
+
+      .glitch::before {
+        animation: glitch 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+        color: #780000;
+        z-index: -1;
+        text-shadow: -2px 0 #c1121f;
+      }
+
+      .glitch::after {
+        animation: glitch 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) reverse
+          infinite;
+        color: #003049;
+        z-index: -2;
+        text-shadow: 2px 0 #669bbc;
+      }
+
+      @keyframes glitch {
+        0% {
+          clip-path: rect(0, 900px, 0, 0);
+        }
+        100% {
+          clip-path: rect(0, 0, 900px, 0);
+        }
+      }
+
+      .card-goth {
+        backdrop-filter: blur(10px);
+        background: rgba(0, 48, 73, 0.3);
+        border: 2px solid #c1121f;
+        box-shadow: inset 0 0 20px rgba(193, 18, 31, 0.2);
+      }
+
+      .btn-y2k {
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+      }
+
+      .btn-y2k::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: rgba(255, 255, 255, 0.2);
+        transition: left 0.3s ease;
+      }
+
+      .btn-y2k:hover::before {
+        left: 100%;
+      }
+
+      .dots-pattern {
+        background-image: radial-gradient(circle, #c1121f 2px, transparent 2px);
+        background-size: 20px 20px;
+      }
+
+      .grid-pattern {
+        background-image:
+          linear-gradient(
+            0deg,
+            transparent 24%,
+            rgba(193, 18, 31, 0.1) 25%,
+            rgba(193, 18, 31, 0.1) 26%,
+            transparent 27%,
+            transparent 74%,
+            rgba(193, 18, 31, 0.1) 75%,
+            rgba(193, 18, 31, 0.1) 76%,
+            transparent 77%,
+            transparent
+          ),
+          linear-gradient(
+            90deg,
+            transparent 24%,
+            rgba(193, 18, 31, 0.1) 25%,
+            rgba(193, 18, 31, 0.1) 26%,
+            transparent 27%,
+            transparent 74%,
+            rgba(193, 18, 31, 0.1) 75%,
+            rgba(193, 18, 31, 0.1) 76%,
+            transparent 77%,
+            transparent
+          );
+        background-size: 40px 40px;
+      }
+    </style>
+  </head>
+  <body class="bg-black text-white overflow-x-hidden">
+    <!-- Navigation Bar -->
+    <nav
+      class="fixed w-full top-0 z-50 border-b-2 border-[#c1121f]"
+      style="background: rgba(0, 0, 0, 0.95)"
+    >
+      <div
+        class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-2xl glow-text" style="color: #c1121f">Midnight Vein</h1>
+        <ul class="flex gap-8 text-sm">
+          <li>
+            <a href="#beranda" class="hover:text-[#c1121f] transition"
+              >BERANDA</a
+            >
+          </li>
+          <li>
+            <a href="#koleksi" class="hover:text-[#c1121f] transition"
+              >KOLEKSI</a
+            >
+          </li>
+          <li>
+            <a href="#tentang" class="hover:text-[#c1121f] transition"
+              >TENTANG</a
+            >
+          </li>
+          <li>
+            <a href="#kontak" class="hover:text-[#c1121f] transition">KONTAK</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      id="beranda"
+      class="relative min-h-screen pt-20 flex items-center justify-center grid-pattern overflow-hidden"
+    >
+      <div
+        class="absolute top-10 right-10 w-72 h-72 bg-[#c1121f] rounded-full mix-blend-screen opacity-10 blur-3xl animate-pulse"
+      ></div>
+      <div
+        class="absolute bottom-20 left-10 w-96 h-96 bg-[#003049] rounded-full mix-blend-screen opacity-10 blur-3xl animate-pulse"
+      ></div>
+
+      <div class="relative z-10 text-center max-w-4xl mx-auto px-6">
+        <div class="mb-8">
+          <h2
+            class="text-7xl md:text-8xl font-bold mb-4 glitch"
+            data-text="AESTHETIC GOTHIC Y2K"
+            style="color: #fdf0d5"
+          >
+            AESTHETIC GOTHIC Y2K
+          </h2>
+          <p class="text-xl md:text-2xl" style="color: #669bbc">
+            • DARK. MOODY. VINTAGE •
+          </p>
+        </div>
+
+        <p class="text-lg mb-8 max-w-2xl mx-auto opacity-80">
+          A bold mix of Y2K, grunge, and gothic aesthetics. Vintage with a
+          modern edge.
+        </p>
+
+        <div class="flex gap-4 justify-center flex-wrap">
+          <button
+            class="btn-y2k px-8 py-3 text-lg font-bold uppercase border-2 border-[#c1121f]"
+            style="background: #c1121f; color: #000"
+          >
+            SHOP NOW
+          </button>
+          <button
+            class="btn-y2k px-8 py-3 text-lg font-bold uppercase border-2 border-[#003049]"
+            style="color: #669bbc; border-color: #669bbc"
+          >
+            SEE CATALOG
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Koleksi Section -->
+    <section id="koleksi" class="relative min-h-screen py-20 px-6 bg-black">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-6xl text-center mb-16" style="color: #c1121f">
+          OUR HOT COLLECTIONS
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Produk 1 -->
+          <div class="card-goth p-6 rounded-lg overflow-hidden group">
+            <div
+              class="relative h-64 bg-gradient-to-b from-[#780000] to-[#003049] rounded-lg mb-4 overflow-hidden"
+            >
+              <div
+                class="absolute inset-0 flex items-center justify-center text-4xl opacity-50"
+              >
+                
+              </div>
+              <div
+                class="absolute inset-0 bg-black opacity-0 group-hover:opacity-20 transition duration-300"
+              ></div>
+              <img
+                src="https://i.pinimg.com/736x/a1/8c/4a/a18c4a4175769680f011a96a6bde4f71.jpg"
+                alt="T-shirt Icon"
+                class="inline-block w-25 h-25 mr-2"
+              />
+            </div>
+            <h3 class="text-xl mb-2" style="color: #fdf0d5">
+              Oversized Gothic Tee
+            </h3>
+            <p class="text-sm opacity-75 mb-4">
+              Kaos oversized dengan desain goth aesthetic yang timeless
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="text-2xl font-bold" style="color: #c1121f"
+                >Rp 129K</span
+              >
+              <button
+                class="btn-y2k px-4 py-2 border-2 border-[#669bbc]"
+                style="color: #669bbc"
+              >
+                +
+              </button>
+            </div>
+          </div>
+
+          <!-- Produk 2 -->
+          <div class="card-goth p-6 rounded-lg overflow-hidden group">
+            <div
+              class="relative h-64 bg-gradient-to-b from-[#c1121f] to-[#780000] rounded-lg mb-4 overflow-hidden"
+            >
+              <div
+                class="absolute inset-0 flex items-center justify-center text-4xl opacity-50"
+              >
+                
+              </div>
+              <img
+                src="https://i.pinimg.com/1200x/02/23/f2/0223f2318e369e87a1c89efe76436560.jpg"
+                alt="T-shirt Icon"
+                class="inline-block w-25 h-25 mr-2"
+              />
+            </div>
+            
+            <h3 class="text-xl mb-2" style="color: #fdf0d5">
+              Vintage Grunge Hoodie
+            </h3>
+            <p class="text-sm opacity-75 mb-4">
+              Hoodie vintage dengan tekstur distressed dan warna moody
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="text-2xl font-bold" style="color: #c1121f"
+                >Rp 249K</span
+              >
+              <button
+                class="btn-y2k px-4 py-2 border-2 border-[#669bbc]"
+                style="color: #669bbc"
+              >
+                +
+              </button>
+            </div>
+          </div>
+
+          <!-- Produk 3 -->
+          <div class="card-goth p-6 rounded-lg overflow-hidden group">
+            <div
+              class="relative h-64 bg-gradient-to-b from-[#003049] to-[#669bbc] rounded-lg mb-4 overflow-hidden"
+            >
+              <div
+                class="absolute inset-0 flex items-center justify-center text-4xl opacity-50"
+              >
+                
+              </div>
+              <img
+                src="https://i.pinimg.com/736x/24/0a/98/240a98c73b805eb63ea20ceaa2688b26.jpg"
+                alt="T-shirt Icon"
+                class="inline-block w-25 h-25 mr-2"
+              />
+            </div>
+            <h3 class="text-xl mb-2" style="color: #fdf0d5">Y2K Cargo Pants</h3>
+            <p class="text-sm opacity-75 mb-4">
+              Celana cargo y2k dengan banyak pocket dan desain bold
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="text-2xl font-bold" style="color: #c1121f"
+                >Rp 199K</span
+              >
+              <button
+                class="btn-y2k px-4 py-2 border-2 border-[#669bbc]"
+                style="color: #669bbc"
+              >
+                +
+              </button>
+            </div>
+          </div>
+
+          <!-- Produk 4 -->
+          <div class="card-goth p-6 rounded-lg overflow-hidden group">
+            <div
+              class="relative h-64 bg-gradient-to-b from-[#fdf0d5] to-[#c1121f] rounded-lg mb-4 overflow-hidden"
+            >
+              <div
+                class="absolute inset-0 flex items-center justify-center text-4xl opacity-50"
+              >
+                
+              </div>
+              <img
+                src="https://i.pinimg.com/1200x/b4/05/1f/b4051f11b6dc8456f9778e787bf55b39.jpg"
+                alt="T-shirt Icon"
+                class="inline-block w-25 h-25 mr-2"
+              />
+            </div>
+            <h3 class="text-xl mb-2" style="color: #fdf0d5">
+              Goth Chain Accessory
+            </h3>
+            <p class="text-sm opacity-75 mb-4">
+              Aksesoris chain gothic dengan desain statement
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="text-2xl font-bold" style="color: #c1121f"
+                >Rp 79K</span
+              >
+              <button
+                class="btn-y2k px-4 py-2 border-2 border-[#669bbc]"
+                style="color: #669bbc"
+              >
+                +
+              </button>
+            </div>
+          </div>
+
+          <!-- Produk 5 -->
+          <div class="card-goth p-6 rounded-lg overflow-hidden group">
+            <div
+              class="relative h-64 bg-gradient-to-b from-[#669bbc] to-[#003049] rounded-lg mb-4 overflow-hidden"
+            >
+              <div
+                class="absolute inset-0 flex items-center justify-center text-4xl opacity-50"
+              >
+                
+              </div>
+              <img
+                src="https://i.pinimg.com/736x/71/ce/f6/71cef65caf795e4dd1bc037e19b7c2f7.jpg"
+                alt="T-shirt Icon"
+                class="inline-block w-25 h-25 mr-2"
+              />
+            </div>
+            <h3 class="text-xl mb-2" style="color: #fdf0d5">
+              Dark Academia Vest
+            </h3>
+            <p class="text-sm opacity-75 mb-4">
+              Rompi dark academia dengan detail bordir gothic
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="text-2xl font-bold" style="color: #c1121f"
+                >Rp 179K</span
+              >
+              <button
+                class="btn-y2k px-4 py-2 border-2 border-[#669bbc]"
+                style="color: #669bbc"
+              >
+                +
+              </button>
+            </div>
+          </div>
+
+          <!-- Produk 6 -->
+          <div class="card-goth p-6 rounded-lg overflow-hidden group">
+            <div
+              class="relative h-64 bg-gradient-to-b from-[#780000] to-[#c1121f] rounded-lg mb-4 overflow-hidden"
+            >
+              <div
+                class="absolute inset-0 flex items-center justify-center text-4xl opacity-50"
+              >
+                
+              </div>
+              <img
+                src="https://i.pinimg.com/1200x/cf/bc/ec/cfbcece7d3af9e45b0c31839dc202aaa.jpg"
+                alt="T-shirt Icon"
+                class="inline-block w-25 h-25 mr-2"
+              />
+            </div>
+            <h3 class="text-xl mb-2" style="color: #fdf0d5">Skirt Y2K Mini</h3>
+            <p class="text-sm opacity-75 mb-4">
+              Mini skirt y2k dengan motif dan cut yang edgy
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="text-2xl font-bold" style="color: #c1121f"
+                >Rp 149K</span
+              >
+              <button
+                class="btn-y2k px-4 py-2 border-2 border-[#669bbc]"
+                style="color: #669bbc"
+              >
+                +
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang Section -->
+    <section
+      id="tentang"
+      class="relative py-20 px-6"
+      style="
+        background: linear-gradient(
+          135deg,
+          rgba(120, 0, 0, 0.1) 0%,
+          rgba(0, 48, 73, 0.1) 100%
+        );
+      "
+    >
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-6xl text-center mb-12" style="color: #669bbc">
+          ABOUT US
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div class="card-goth p-8 rounded-lg">
+            <h3 class="text-3xl mb-4" style="color: #fdf0d5">
+              Y2K AESTHETIC REIMAGINED
+            </h3>
+            <p class="mb-4 text-lg leading-relaxed opacity-90">
+              We present a fashion collection that blends Y2K nostalgia with
+              contemporary grunge and gothic influences. Each piece is designed
+              to reflect your unique identity. From oversized tees to edgy cargo
+              pants, we believe fashion is a form of self-expression. Crafted
+              with attention to detail and premium quality.
+            </p>
+            <p class="text-lg leading-relaxed opacity-90">
+              If you want it slightly shorter or more high-end sounding, I can
+              refine it.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div class="card-goth p-6 rounded-lg text-center">
+              <div class="text-4xl mb-2">100+</div>
+              <div class="text-sm opacity-75">PRODUCT</div>
+            </div>
+            <div class="card-goth p-6 rounded-lg text-center">
+              <div class="text-4xl mb-2">500K+</div>
+              <div class="text-sm opacity-75">BELOVED CUSTOMERS</div>
+            </div>
+            <div class="card-goth p-6 rounded-lg text-center">
+              <div class="text-4xl mb-2">⭐⭐⭐⭐⭐</div>
+              <div class="text-sm opacity-75">DAMN GOOD RATING</div>
+            </div>
+            <div class="card-goth p-6 rounded-lg text-center">
+              <div class="text-4xl mb-2">24/7</div>
+              <div class="text-sm opacity-75">CUSTOMER SUPPORT</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section
+      id="kontak"
+      class="relative py-20 px-6 bg-black border-t-2 border-[#c1121f]"
+    >
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-6xl mb-8" style="color: #c1121f">CONTACT US 🦇🧛‍♀️</h2>
+        <p class="text-xl mb-8 opacity-75">
+          Do you have something on your mind? why dont you call us? as you wish
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+          <div class="card-goth p-6 rounded-lg">
+            <div class="text-3xl mb-2">📧</div>
+            <p class="font-bold mb-2">Email</p>
+            <p class="opacity-75">midnight_vein@gmail.com</p>
+          </div>
+          <div class="card-goth p-6 rounded-lg">
+            <div class="text-3xl mb-2">📱</div>
+            <p class="font-bold mb-2">WhatsApp</p>
+            <p class="opacity-75">+62 812-3456-7890</p>
+          </div>
+          <div class="card-goth p-6 rounded-lg">
+            <div class="text-3xl mb-2">📍</div>
+            <p class="font-bold mb-2">Our Place</p>
+            <p class="opacity-75">Melbourne, Australia</p>
+          </div>
+        </div>
+
+        <form class="max-w-2xl mx-auto">
+          <div class="mb-6">
+            <input
+              type="text"
+              placeholder="Your Name"
+              class="w-full px-6 py-3 bg-transparent border-2 border-[#669bbc] rounded-lg focus:outline-none focus:border-[#c1121f] transition text-white placeholder-gray-500"
+            />
+          </div>
+          <div class="mb-6">
+            <input
+              type="email"
+              placeholder="Your Email"
+              class="w-full px-6 py-3 bg-transparent border-2 border-[#669bbc] rounded-lg focus:outline-none focus:border-[#c1121f] transition text-white placeholder-gray-500"
+            />
+          </div>
+          <div class="mb-6">
+            <textarea
+              placeholder="Give me your massage babe.."
+              rows="5"
+              class="w-full px-6 py-3 bg-transparent border-2 border-[#669bbc] rounded-lg focus:outline-none focus:border-[#c1121f] transition text-white placeholder-gray-500"
+            ></textarea>
+          </div>
+          <button
+            type="submit"
+            class="btn-y2k px-8 py-3 text-lg font-bold uppercase border-2 border-[#c1121f] w-full"
+            style="background: #c1121f; color: #000"
+          >
+            Send Massage
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Modal Pop-up -->
+    <div id="cartModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2 class="text-3xl mb-4" style="color: #c1121f">
+          YOUR ITEM WERE ADDED!!!
+        </h2>
+        <div class="iso-glitch-box mb-6">
+          <p class="text-2xl font-bold" style="color: #fdf0d5">✓ SUKSES</p>
+        </div>
+        <p class="mb-6 text-lg opacity-90">
+          Item telah ditambahkan ke keranjang belanja Anda. Lanjutkan berbelanja
+          atau checkout sekarang?
+        </p>
+        <div class="flex gap-4 justify-center">
+          <button
+            class="btn-y2k px-6 py-2 border-2 border-[#669bbc]"
+            style="color: #669bbc; width: 100%"
+            onclick="closeModal()"
+          >
+            Lanjut Belanja
+          </button>
+          <button
+            class="btn-y2k px-6 py-2 border-2 border-[#c1121f]"
+            style="background: #c1121f; color: #000; width: 100%"
+          >
+            Checkout
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="border-t-2 border-[#c1121f] py-8 px-6 text-center">
+      <div class="max-w-6xl mx-auto">
+        <p class="mb-4">BAJU Y2K © 2024 • MADE WITH DARK VIBES</p>
+        <div class="flex justify-center gap-6 mb-4">
+          <a href="#" class="hover:text-[#c1121f] transition">Instagram</a>
+          <a href="#" class="hover:text-[#c1121f] transition">TikTok</a>
+          <a href="#" class="hover:text-[#c1121f] transition">Twitter</a>
+        </div>
+        <p class="text-sm opacity-50">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+      </div>
+    </footer>
+
+    <script>
+      // Smooth scroll untuk navigation
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth" });
+          }
+        });
+      });
+
+      // Navbar background on scroll
+      const navbar = document.querySelector("nav");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 100) {
+          navbar.style.borderBottomColor = "#c1121f";
+        }
+      });
+
+      // Modal Pop-up Functions
+      const modal = document.getElementById("cartModal");
+      const closeBtn = document.querySelector(".close-modal");
+      const openModalBtn = document.querySelector(".open-modal-btn");
+
+      // Open modal when "Belanja Sekarang" is clicked
+      if (openModalBtn) {
+        openModalBtn.addEventListener("click", function () {
+          openModal();
+        });
+      }
+
+      // Open modal untuk semua tombol + (Add to Cart)
+      document.querySelectorAll(".btn-y2k").forEach((btn) => {
+        if (btn.textContent.trim() === "+") {
+          btn.addEventListener("click", function (e) {
+            e.preventDefault();
+            openModal();
+            createParticles(e);
+          });
+        }
+      });
+
+      function openModal() {
+        modal.classList.add("show");
+      }
+
+      function closeModal() {
+        modal.classList.remove("show");
+      }
+
+      // Close modal ketika klik X
+      closeBtn.addEventListener("click", closeModal);
+
+      // Close modal ketika klik di luar modal content
+      window.addEventListener("click", function (event) {
+        if (event.target === modal) {
+          closeModal();
+        }
+      });
+
+      // Particle effect untuk klik
+      function createParticles(e) {
+        const particleCount = 8;
+        for (let i = 0; i < particleCount; i++) {
+          const particle = document.createElement("div");
+          particle.className = "particle";
+
+          const x = e.clientX || window.innerWidth / 2;
+          const y = e.clientY || window.innerHeight / 2;
+          const angle = (i / particleCount) * Math.PI * 2;
+          const velocity = 3 + Math.random() * 3;
+
+          particle.style.left = x + "px";
+          particle.style.top = y + "px";
+          particle.style.animation = `float-particle ${0.8 + Math.random() * 0.4}s ease-out forwards`;
+          particle.style.setProperty("--tx", Math.cos(angle) * 100 + "px");
+          particle.style.setProperty("--ty", Math.sin(angle) * 100 + "px");
+
+          document.body.appendChild(particle);
+
+          setTimeout(() => particle.remove(), 1200);
+        }
+      }
+
+      // Add glitch effect on scroll untuk hero section
+      const glitchElements = document.querySelectorAll(".glitch");
+      glitchElements.forEach((el) => {
+        el.addEventListener("mouseenter", function () {
+          this.style.animation = "none";
+          setTimeout(() => {
+            this.style.animation = "";
+          }, 10);
+        });
+      });
+
+      // Glitch ISO effect pada subtitle
+      const glitchIsoElements = document.querySelectorAll(".glitch-iso");
+      glitchIsoElements.forEach((el) => {
+        el.addEventListener("mouseover", function () {
+          this.style.textShadow = "-3px -3px 0px #780000, 3px 3px 0px #003049";
+        });
+        el.addEventListener("mouseout", function () {
+          this.style.textShadow = "";
+        });
+      });
+
+      // Floating animation untuk iso-glitch-box
+      const isoBoxes = document.querySelectorAll(".iso-glitch-box");
+      isoBoxes.forEach((box) => {
+        box.addEventListener("mouseover", function () {
+          this.style.transform = "scale(1.1) rotate(-2deg)";
+        });
+        box.addEventListener("mouseout", function () {
+          this.style.transform = "scale(1) rotate(0deg)";
+        });
+      });
+    </script>
+  </body>
+</html>
